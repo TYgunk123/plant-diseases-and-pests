@@ -1,0 +1,12 @@
+{
+  "train_images": 4560,
+  "validation_images": 1140,
+  "classes": 38,
+  "validation": {
+    "accuracy": 0.9157894736842105
+  },
+  "baseline_accuracy": 0.5631579160690308,
+  "architecture": "MobileNetV2 alpha 0.75 ImageNet, frozen backbone",
+  "seed": 42,
+  "tflite_weights": "float16"
+}
