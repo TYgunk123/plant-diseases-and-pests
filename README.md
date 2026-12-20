@@ -12,7 +12,9 @@ Android 離線植物葉片分類與野外觀測紀錄 App。使用 CameraX 取�
 
 ## 模型與資料
 
-GitHub 儲存庫不包含大型原始 `archive.zip`。若要重新訓練，請自行取得資料集並放到 `plant-diseases-and-pests-main/archive.zip`，或用 `--archive` 指定位置。App 已包含可離線推論的模型。
+資料集來源為 Kaggle 的 [New Plant Diseases Dataset](https://www.kaggle.com/datasets/vipoooool/new-plant-diseases-dataset/data)，由 vipoooool 分享。下載與使用前請查看資料集頁面的授權及使用條件。
+
+GitHub 儲存庫不包含大型原始 `archive.zip`。若要重新訓練，請從 Kaggle 下載資料集，放到 `plant-diseases-and-pests-main/archive.zip`，或用 `--archive` 指定位置。App 已包含可離線推論的模型，執行辨識時不需下載資料集。
 
 模型使用 `plant-diseases-and-pests-main/archive.zip` 中的植物影像。資料包含 38 個影像類別，涵蓋健康葉片及多種病蟲害。
 
